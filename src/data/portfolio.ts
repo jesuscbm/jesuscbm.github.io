@@ -429,6 +429,22 @@ export const portfolio: PortfolioData = {
       featured: true,
     },
     {
+      id: "lokal",
+      title: { en: "lokAl — paid local AI agents", es: "lokAl — agentes de IA locales de pago" },
+      blurb: {
+        en: "A hackathon project that turns a locally-run LLM into a paid agent on Cardano, so a buyer's data never leaves the seller's machine.",
+        es: "Un proyecto de hackathon que convierte un LLM ejecutado en local en un agente de pago sobre Cardano, de modo que los datos del comprador nunca salen de la máquina del vendedor.",
+      },
+      longDescription: {
+        en: "Built at the TUM Blockchain & AI Hackathon 2026 with Sokosumi, Masumi and Blockfrost. Payments sit in Masumi escrow on Cardano, the local model does the work, and a result hash is committed on-chain for disputes.",
+        es: "Construido en el TUM Blockchain & AI Hackathon 2026 con Sokosumi, Masumi y Blockfrost. Los pagos quedan en depósito (escrow) de Masumi sobre Cardano, el modelo local hace el trabajo y un hash del resultado se registra en la cadena para las disputas.",
+      },
+      status: { en: "hackathon project", es: "proyecto de hackathon" },
+      badges: ["Node.js", "LLM", "Cardano", { en: "Blockchain", es: "Blockchain" }],
+      links: [{ label: { en: "Source", es: "Código" }, url: "https://github.com/jesuscbm/lokAl" }],
+      relatedPosts: ["lokal"],
+    },
+    {
       id: "memory-allocator",
       title: { en: "malloc from scratch", es: "malloc desde cero" },
       blurb: {

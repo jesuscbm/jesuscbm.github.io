@@ -109,7 +109,72 @@ So using this system call, we decided this architecture:
 - Many threads are just waiting on the `LockFreeQueue` for connections to be
   pushed.
 
-![Reactor architecture: a single epoll thread accepts connections and dispatches them to a worker pool through a lock-free MPMC queue; workers send responses back to the sockets](./http-server-architecture.svg)
+<figure style="margin-block:1.75rem;border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden;background:var(--bg);">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-label="Reactor architecture: a single epoll thread accepts connections and dispatches them to a worker pool through a lock-free MPMC ring buffer; workers send responses back to the sockets." style="display:block;width:100%;height:auto;">
+  <defs>
+    <marker id="hs-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3 L0,6 Z" style="fill:var(--accent-2)"/>
+    </marker>
+    <marker id="hs-arrowReturn" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3 L0,6 Z" style="fill:var(--fg-dim)"/>
+    </marker>
+    <style>
+      .hs-box      { fill:var(--bg-2); stroke:var(--border-strong); stroke-width:1.5; }
+      .hs-cell     { fill:var(--bg); stroke:var(--border-strong); stroke-width:1; }
+      .hs-cellHot  { fill:var(--accent); stroke:var(--accent); stroke-width:1; }
+      .hs-title    { fill:var(--fg); font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:16px; font-weight:700; }
+      .hs-sub      { fill:var(--fg-2); font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; }
+      .hs-dim      { fill:var(--fg-dim); font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; }
+      .hs-label    { fill:var(--accent-2); font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; }
+      .hs-labelDim { fill:var(--fg-dim); font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; }
+      .hs-edge     { stroke:var(--accent-2); stroke-width:2; fill:none; }
+      .hs-edgeDim  { stroke:var(--fg-dim); stroke-width:2; fill:none; stroke-dasharray:6 5; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="340" style="fill:var(--bg)"/>
+
+  <rect class="hs-box" x="30"  y="140" width="150" height="80" rx="12"/>
+  <text class="hs-title" x="105" y="176" text-anchor="middle">TCP sockets</text>
+  <text class="hs-sub"   x="105" y="198" text-anchor="middle">(file descriptors)</text>
+
+  <rect class="hs-box" x="260" y="140" width="180" height="80" rx="12"/>
+  <text class="hs-title" x="350" y="176" text-anchor="middle">Main thread</text>
+  <text class="hs-sub"   x="350" y="198" text-anchor="middle">epoll reactor</text>
+
+  <rect class="hs-box" x="520" y="110" width="210" height="130" rx="12"/>
+  <text class="hs-title" x="625" y="137" text-anchor="middle">Lock-free</text>
+  <text class="hs-title" x="625" y="157" text-anchor="middle">MPMC queue</text>
+  <rect class="hs-cell"    x="532" y="172" width="26" height="34" rx="4"/>
+  <rect class="hs-cell"    x="564" y="172" width="26" height="34" rx="4"/>
+  <rect class="hs-cell"    x="596" y="172" width="26" height="34" rx="4"/>
+  <rect class="hs-cellHot" x="628" y="172" width="26" height="34" rx="4"/>
+  <rect class="hs-cell"    x="660" y="172" width="26" height="34" rx="4"/>
+  <rect class="hs-cell"    x="692" y="172" width="26" height="34" rx="4"/>
+  <text class="hs-dim" x="625" y="228" text-anchor="middle">bounded ring buffer</text>
+
+  <rect class="hs-box" x="790" y="80" width="140" height="200" rx="12"/>
+  <text class="hs-title" x="860" y="108" text-anchor="middle">Worker pool</text>
+  <rect class="hs-box" x="805" y="125" width="110" height="34" rx="9"/>
+  <text class="hs-sub"   x="860" y="147" text-anchor="middle">worker</text>
+  <rect class="hs-box" x="805" y="173" width="110" height="34" rx="9"/>
+  <text class="hs-sub"   x="860" y="195" text-anchor="middle">worker</text>
+  <rect class="hs-box" x="805" y="221" width="110" height="34" rx="9"/>
+  <text class="hs-sub"   x="860" y="243" text-anchor="middle">worker</text>
+
+  <line class="hs-edge" x1="180" y1="180" x2="258" y2="180" marker-end="url(#hs-arrow)"/>
+  <text class="hs-label" x="219" y="170" text-anchor="middle">event</text>
+
+  <line class="hs-edge" x1="440" y1="180" x2="518" y2="180" marker-end="url(#hs-arrow)"/>
+  <text class="hs-label" x="479" y="170" text-anchor="middle">push</text>
+
+  <line class="hs-edge" x1="730" y1="180" x2="788" y2="180" marker-end="url(#hs-arrow)"/>
+  <text class="hs-label" x="759" y="170" text-anchor="middle">pop</text>
+
+  <path class="hs-edgeDim" d="M860,280 L860,316 L105,316 L105,222" marker-end="url(#hs-arrowReturn)"/>
+  <text class="hs-labelDim" x="482" y="308" text-anchor="middle">send() response</text>
+</svg>
+</figure>
 
 The key detail is `EPOLLONESHOT`: after a worker handles a connection, the
 socket is removed from epoll until the worker explicitly re-arms it, so two
