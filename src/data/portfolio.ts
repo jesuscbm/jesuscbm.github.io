@@ -150,8 +150,8 @@ export const portfolio: PortfolioData = {
       es: "Estudiante de Informática y Matemáticas",
     },
     description: {
-      en: "Jesús Blázquez, Computer Science and Mathematics student at UAM, based in Spain. Systems programming in C and C++, security research, and mathematics.",
-      es: "Jesús Blázquez, estudiante de Ingeniería Informática y Matemáticas en la UAM (España). Programación de sistemas en C y C++, investigación en seguridad y matemáticas.",
+      en: "Jesús Blázquez, Computer Science and Mathematics student at UAM, currently on exchange at TUM in Munich. Systems programming in C and C++, security research, and mathematics.",
+      es: "Jesús Blázquez, estudiante de Ingeniería Informática y Matemáticas en la UAM, de intercambio en la TUM (Múnich). Programación de sistemas en C y C++, investigación en seguridad y matemáticas.",
     },
     keywords: [
       "Jesús Blázquez",
@@ -170,8 +170,8 @@ export const portfolio: PortfolioData = {
   hero: {
     name: "Jesús Blázquez",
     role: {
-      en: "CS & Mathematics student · UAM",
-      es: "Estudiante de Informática y Matemáticas · UAM",
+      en: "CS & Mathematics student · UAM · TUM",
+      es: "Estudiante de Informática y Matemáticas · UAM · TUM",
     },
     tagline: {
       en: "Systems programmer at heart, mathematician by training. I like software close to the hardware and easy to reason about.",
@@ -201,26 +201,26 @@ export const portfolio: PortfolioData = {
         es: "**Código integrado en FreeBSD**: funciones de coma flotante de C23 en libm, la biblioteca matemática del sistema.",
       },
       {
-        en: "**HTTP/1.1 server from scratch** in C++17, with an epoll event loop and a thread pool: **123k requests/s** in benchmarks.",
-        es: "**Servidor HTTP/1.1 desde cero** en C++17, con un bucle de eventos epoll y un pool de hilos: **123 000 peticiones/s** en pruebas de rendimiento.",
+        en: "**HTTP/1.1 server from scratch** in C++20, with an epoll event loop and a thread pool: **123k requests/s** in benchmarks.",
+        es: "**Servidor HTTP/1.1 desde cero** en C++20, con un bucle de eventos epoll y un pool de hilos: **123 000 peticiones/s** en pruebas de rendimiento.",
       },
       {
-        en: "**GPA 9.14/10** and an Academic Excellence Scholarship (2024).",
-        es: "**Nota media de 9,14/10** y Beca de Excelencia Académica (2024).",
+        en: "**GPA 9.06/10**, three Matrícula de Honor (top 5% grade) and the Comunidad de Madrid Excellence Scholarship (2024/25, 2025/26).",
+        es: "**Nota media de 9,06/10**, tres Matrículas de Honor y la Beca de Excelencia de la Comunidad de Madrid (2024/25 y 2025/26).",
       },
     ],
     now: {
-      en: "Next: Erasmus exchange at TUM (Munich), October 2026 to August 2027.",
-      es: "Próximamente: Erasmus en la TUM (Múnich), de octubre de 2026 a agosto de 2027.",
+      en: "Now: Erasmus exchange at TUM (Munich) until August 2027. In the 2027 summer semester, a Guided Research in Prof. Pramod Bhatotia's chair on systems for fast and secure ML inference.",
+      es: "Ahora: Erasmus en la TUM (Múnich) hasta agosto de 2027. En el semestre de verano de 2027, una Guided Research en la cátedra del Prof. Pramod Bhatotia sobre sistemas para inferencia de ML rápida y segura.",
     },
     facts: [
       {
         key: { en: "status", es: "estado" },
-        value: { en: "student · UAM, CS + Maths", es: "estudiante · UAM, Informática + Matemáticas" },
+        value: { en: "student · UAM, CS + Maths · Erasmus at TUM", es: "estudiante · UAM, Informática + Matemáticas · Erasmus en la TUM" },
       },
       {
         key: { en: "location", es: "ubicación" },
-        value: { en: "Spain", es: "España" },
+        value: { en: "Munich, Germany", es: "Múnich, Alemania" },
       },
       {
         key: { en: "spoken", es: "idiomas" },
@@ -230,7 +230,7 @@ export const portfolio: PortfolioData = {
   },
 
   skills: [
-    { name: { en: "languages", es: "lenguajes" }, items: ["C++", "C", "Python", "Bash", "Lua", "Java"] },
+    { name: { en: "languages", es: "lenguajes" }, items: ["C++", "C", "Python", "Bash"] },
     {
       name: { en: "systems", es: "sistemas" },
       items: [
@@ -250,7 +250,7 @@ export const portfolio: PortfolioData = {
         { en: "memory safety", es: "seguridad de memoria" },
       ],
     },
-    { name: { en: "tooling", es: "herramientas" }, items: ["GDB", "Valgrind", "AddressSanitizer", "Make/CMake", "Git", "Neovim"] },
+    { name: { en: "tooling", es: "herramientas" }, items: ["GDB", "Valgrind", "AddressSanitizer", "Make/CMake", "Git"] },
     {
       name: { en: "maths", es: "matemáticas" },
       items: [
@@ -280,12 +280,16 @@ export const portfolio: PortfolioData = {
               es: "Fuzzing del código de i2pd (C++ multihilo); diagnóstico de corrupción de memoria, condiciones de carrera y fugas con GDB, Valgrind y AddressSanitizer.",
             },
             {
+              en: "Built an ephemeral Docker testnet of i2pd and Java I2P routers (`i2p_testnet`) to run attack experiments in isolation.",
+              es: "Construcción de una testnet efímera en Docker con routers i2pd y Java I2P (`i2p_testnet`) para ejecutar los experimentos de ataque de forma aislada.",
+            },
+            {
               en: "Found a vulnerability in i2pd (CVE ID [CENSORED]); technical details [CENSORED] pending coordinated disclosure.",
               es: "Hallazgo de una vulnerabilidad en i2pd (CVE ID [CENSORED]); detalles técnicos [CENSORED] pendientes de divulgación coordinada.",
             },
             {
-              en: "Supervised by Dr. David Basin and Ms. Nadia Markova; paper under submission (venue [CENSORED] pending review).",
-              es: "Bajo la supervisión del Dr. David Basin y Nadia Markova; artículo enviado (venue [CENSORED] pending review).",
+              en: "Supervised by Prof. David Basin and Nadia Markova; paper under submission (venue [CENSORED] pending review).",
+              es: "Bajo la supervisión del Prof. David Basin y Nadia Markova; artículo enviado (congreso [CENSORED] pendiente de revisión).",
             },
           ],
         },
@@ -304,15 +308,15 @@ export const portfolio: PortfolioData = {
       date: { en: "Expected 2028", es: "Fin previsto: 2028" },
       year: 2028,
       summary: {
-        en: "GPA 9.14/10. Distinctions in Computer Architecture (2026) and Data Structures (2024).",
-        es: "Nota media 9,14/10. Matrícula de Honor en Arquitectura de Computadores (2026) y Estructuras de Datos (2024).",
+        en: "GPA 9.06/10. Matrícula de Honor (top 5% grade) in Computer Architecture (2026), Data Structures (2024) and Programming Project (2024).",
+        es: "Nota media 9,06/10. Matrícula de Honor en Arquitectura de Computadores (2026), Estructuras de Datos (2024) y Proyecto de Programación (2024).",
       },
       courses: [
         { en: "Operating Systems", es: "Sistemas Operativos" },
         { en: "Computer Architecture", es: "Arquitectura de Computadores" },
-        { en: "Algorithm Design", es: "Diseño de Algoritmos" },
-        { en: "Networks", es: "Redes" },
-        { en: "Numerical Analysis", es: "Análisis Numérico" },
+        { en: "Analysis of Algorithms", es: "Análisis de Algoritmos" },
+        { en: "Computer Networks I–II", es: "Redes de Comunicaciones I y II" },
+        { en: "Numerical Analysis", es: "Cálculo Numérico" },
         { en: "Linear Algebra", es: "Álgebra Lineal" },
       ],
     },
@@ -323,9 +327,16 @@ export const portfolio: PortfolioData = {
       date: { en: "Oct 2026 – Aug 2027", es: "Oct 2026 – ago 2027" },
       year: 2027,
       summary: {
-        en: "Planned courses: Computer Systems, High Performance Computing, Cybersecurity, Artificial Intelligence.",
-        es: "Asignaturas previstas: Sistemas de Computadores, Computación de Altas Prestaciones, Ciberseguridad, Inteligencia Artificial.",
+        en: "Guided Research (summer 2027) in Prof. Pramod Bhatotia's chair on systems for fast and secure ML inference.",
+        es: "Guided Research (verano de 2027) en la cátedra del Prof. Pramod Bhatotia sobre sistemas para inferencia de ML rápida y segura.",
       },
+      courses: [
+        "Machine Learning",
+        "Network Security",
+        "Parallel Programming",
+        "Introduction to Deep Learning",
+        { en: "Advanced Systems Programming (lab)", es: "Advanced Systems Programming (laboratorio)" },
+      ],
     },
     {
       title: "Sino-Euro Spring School 2026",
@@ -352,11 +363,11 @@ export const portfolio: PortfolioData = {
 
   achievements: [
     {
-      title: { en: "Academic Excellence Scholarship", es: "Beca de Excelencia Académica" },
-      year: 2024,
+      title: { en: "Comunidad de Madrid Excellence Scholarship", es: "Beca de Excelencia de la Comunidad de Madrid" },
+      year: 2025,
       content: {
-        en: "Awarded by the Community of Madrid and UAM to the students with the highest grades.",
-        es: "Concedida por la Comunidad de Madrid y la UAM a los mejores expedientes.",
+        en: "Merit scholarship for university students whose grade average clears a cut-off; awarded in 2024/25 and 2025/26.",
+        es: "Beca por mérito para universitarios cuya nota media supera una nota de corte; concedida en 2024/25 y 2025/26.",
       },
     },
     {
@@ -376,15 +387,15 @@ export const portfolio: PortfolioData = {
       id: "posthaste",
       title: { en: "POSTHaste HTTP server", es: "Servidor HTTP POSTHaste" },
       blurb: {
-        en: "A zero-dependency HTTP/1.1 server written from scratch in C++17, benchmarked at 123k requests/s.",
-        es: "Un servidor HTTP/1.1 sin dependencias, escrito desde cero en C++17, con 123 000 peticiones/s en pruebas de rendimiento.",
+        en: "A zero-dependency HTTP/1.1 server written from scratch in C++20, benchmarked at 123k requests/s.",
+        es: "Un servidor HTTP/1.1 sin dependencias, escrito desde cero en C++20, con 123 000 peticiones/s en pruebas de rendimiento.",
       },
       longDescription: {
         en: "Reactor pattern on an edge-triggered epoll loop, a bounded lock-free MPMC queue, and a worker thread pool, serving a Pastebin-style app. The write-up covers the architecture and a response-framing bug that only appeared behind Nginx.",
         es: "Patrón Reactor sobre un bucle epoll edge-triggered, una cola MPMC lock-free acotada y un pool de hilos, sirviendo una aplicación tipo Pastebin. El artículo explica la arquitectura y un fallo de enmarcado de respuestas que solo aparecía detrás de Nginx.",
       },
       image: "/img/projects/posthaste.png",
-      badges: ["C++17", "epoll", "Lock-Free", { en: "Networking", es: "Redes" }],
+      badges: ["C++20", "epoll", "Lock-Free", { en: "Networking", es: "Redes" }],
       links: [{ label: { en: "Source", es: "Código" }, url: "https://github.com/jesuscbm/posthaste" }],
       relatedPosts: ["architecturing_an_http_server"],
       featured: true,
@@ -425,12 +436,12 @@ export const portfolio: PortfolioData = {
       },
       status: { en: "pending disclosure", es: "pendiente de divulgación" },
       badges: ["I2P", "C++", "Fuzzing", { en: "Security Research", es: "Seguridad" }],
-      links: [],
+      links: [{ label: "Testnet", url: "https://github.com/jesuscbm/i2p_testnet" }],
       featured: true,
     },
     {
       id: "lokal",
-      title: { en: "lokAl — paid local AI agents", es: "lokAl — agentes de IA locales de pago" },
+      title: { en: "lokAl: paid local AI agents", es: "lokAl: agentes de IA locales de pago" },
       blurb: {
         en: "A hackathon project that turns a locally-run LLM into a paid agent on Cardano, so a buyer's data never leaves the seller's machine.",
         es: "Un proyecto de hackathon que convierte un LLM ejecutado en local en un agente de pago sobre Cardano, de modo que los datos del comprador nunca salen de la máquina del vendedor.",

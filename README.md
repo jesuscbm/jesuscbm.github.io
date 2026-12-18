@@ -1,4 +1,4 @@
-# Jesús Blázquez — Portfolio
+# Jesús Blázquez: Portfolio
 
 Personal portfolio and blog, showcasing work in low-level systems programming,
 mathematics, and security research.
@@ -7,7 +7,7 @@ Live at **[www.jesusblazquez.eu](https://www.jesusblazquez.eu)**.
 
 ## Tech stack
 
-- **[Astro](https://astro.build/)** (static output) — ships zero JS by default;
+- **[Astro](https://astro.build/)** (static output): ships zero JS by default;
   interactive/animated bits are small, self-contained scripts.
 - **Content Collections** for the blog and (optional) project pages, with
   type-safe front matter and bidirectional relations via `reference()`.
@@ -73,15 +73,15 @@ Every text field takes either a plain string (used for both languages: names,
 missing a language. In prose fields, `**text**` renders as a highlight and
 `` `text` `` as code.
 
-- **About** — `about.intro` (one or two sentences) and `about.highlights`
+- **About**: `about.intro` (one or two sentences) and `about.highlights`
   (short, scannable facts; wrap the key phrase of each in `**…**`).
-- **Experience / job** — add to `experience[].jobs`; `details` are bullets.
-- **Education** — add to `education[]`; `courses` is shown as a compact list.
+- **Experience / job**: add to `experience[].jobs`; `details` are bullets.
+- **Education**: add to `education[]`; `courses` is shown as a compact list.
   `year` (the year it ends or ended) places it on the Studies timeline.
-- **Achievement** — add to `achievements[]`. It appears on the same timeline
+- **Achievement**: add to `achievements[]`. It appears on the same timeline
   as the studies, at its `year`, marked as an award.
-- **Skill** — add to the relevant `skills[]` group (or add a new group).
-- **Project** — push to `projects[]`. Every project is listed on
+- **Skill**: add to the relevant `skills[]` group (or add a new group).
+- **Project**: push to `projects[]`. Every project is listed on
   `/projects/`; `featured: true` also puts it on the home page (keep that to
   about three):
 
@@ -120,7 +120,7 @@ image: ./cover.png       # optional; co-locate the file next to index.md
 ---
 
 Body in Markdown. Co-locate images next to `index.md` and reference them
-with `./image.png` — Astro optimizes them. Fenced code blocks are highlighted
+with `./image.png`; Astro optimizes them. Fenced code blocks are highlighted
 at build time. GFM tables are supported and scroll on mobile.
 ```
 
@@ -150,7 +150,7 @@ Full write-up in Markdown…
 ```
 
 The matching project automatically gains a **“Case study →”** link. The card
-itself is still authored in `portfolio.ts` — this file only *enriches* it with a
+itself is still authored in `portfolio.ts`; this file only *enriches* it with a
 page. (Tradeoff: quick entries stay in one file; only projects that deserve a
 long page get a second file, keyed by the same `id`.)
 
@@ -176,7 +176,7 @@ build, so you can preview them at `/es/`. Add `"es"` to publish.
 
 ## How to: link a blog post ↔ a project
 
-Links are **bidirectional** and resolved at build time — declare them on either
+Links are **bidirectional** and resolved at build time: declare them on either
 side (or both; they’re merged and de-duplicated):
 
 - **From the project:** in `portfolio.ts`, set
@@ -197,18 +197,18 @@ The mark set lives in `src/lib/glyphs.ts`, grouped into families: **Abstract**,
 Each is pure SVG on a `0 0 100 100` viewBox, monochrome (`currentColor`),
 stroke-draw animatable, and legible at favicon size.
 
-The live mark is `cinb` — a monoline **C inscribed in a B** — so the favicons in
+The live mark is `cinb`, a monoline **C inscribed in a B**, so the favicons in
 `public/favicon.svg` and `public/img/` carry that same geometry.
 
 Preview them side-by-side at **`/logos/`** (`npm run dev`, then visit
-`/logos/`; click a tile to replay its draw). That page is **dev-only** — it is
+`/logos/`; click a tile to replay its draw). That page is **dev-only**: it is
 not emitted by `npm run build`, so it never deploys. Choose one by setting
 `MARK` in `src/data/site.ts`; it propagates to the navbar, footer, and the
 default glyph.
 
 ### How to add a mark
 
-Everything is keyed by the same id, in `src/lib/glyphs.ts` — four edits, no
+Everything is keyed by the same id, in `src/lib/glyphs.ts`: four edits, no
 page changes (the `/logos/` grid iterates `GLYPH_GROUPS` automatically):
 
 1. Push the id onto the `GLYPHS` tuple (this defines the `GlyphName` type).
