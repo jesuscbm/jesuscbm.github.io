@@ -15,9 +15,8 @@ export const DEFAULT_LANG: Lang = "en";
  * Languages offered to visitors and search engines (language switcher,
  * hreflang, sitemap). A language missing here still builds under /<lang>/ so
  * it can be previewed, but nothing links to it and it is marked noindex.
- * Spanish is parked until the translation is reviewed: add "es" to publish it.
  */
-export const PUBLISHED_LANGS: readonly Lang[] = ["en"];
+export const PUBLISHED_LANGS: readonly Lang[] = ["en", "es"];
 export const isPublished = (lang: Lang) => PUBLISHED_LANGS.includes(lang);
 
 export const LANG_META: Record<

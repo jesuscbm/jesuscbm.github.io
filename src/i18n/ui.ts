@@ -142,7 +142,7 @@ const es: UI = {
       "Todo lo que he construido o roto, incluidos los proyectos pequeños. Los marcados con estrella son los de la portada.",
     featured: "destacado",
     writeup: "Artículo (en inglés)",
-    caseStudy: "Caso de estudio",
+    caseStudy: "Ver en detalle",
     backHome: "Inicio",
   },
   education: {
@@ -161,7 +161,7 @@ const es: UI = {
   blog: {
     eyebrow: "artículos",
     title: "Notas y artículos",
-    lede: "Artículos largos sobre programación de sistemas, investigación en seguridad y los proyectos que hay detrás.",
+    lede: "Artículos en profundidad sobre programación de sistemas, investigación en seguridad y los proyectos que hay detrás.",
     tags: "Etiquetas",
     empty: "Todavía no hay artículos publicados.",
     read: "leer",

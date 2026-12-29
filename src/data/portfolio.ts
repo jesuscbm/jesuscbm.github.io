@@ -175,7 +175,7 @@ export const portfolio: PortfolioData = {
     },
     tagline: {
       en: "Systems programmer at heart, mathematician by training. I like software close to the hardware and easy to reason about.",
-      es: "Programador de sistemas de corazón, matemático de formación. Me gusta el software cerca del hardware y fácil de razonar.",
+      es: "Programador de sistemas por vocación, matemático de formación. Me gusta el software cercano al hardware y fácil de entender.",
     },
     cvUrl: "/jesusblazquez_cv.pdf",
   },
@@ -189,12 +189,12 @@ export const portfolio: PortfolioData = {
   about: {
     intro: {
       en: "I'm a **student** in the Computer Science and Mathematics double degree at the Universidad Autónoma de Madrid (UAM). I write low-level C and C++, contribute to open source, and do security research.",
-      es: "Soy **estudiante** del doble grado en Ingeniería Informática y Matemáticas en la Universidad Autónoma de Madrid (UAM). Programo en C y C++ a bajo nivel, contribuyo a software libre e investigo en seguridad.",
+      es: "Soy **estudiante** del doble grado en Ingeniería Informática y Matemáticas en la Universidad Autónoma de Madrid (UAM). Programo en C y C++ a bajo nivel, contribuyo al software libre e investigo en seguridad.",
     },
     highlights: [
       {
         en: "**INSAIT research fellow**, one of 15 students picked from 2,800+ applicants. **Found a vulnerability in i2pd** by fuzzing it (CVE ID [CENSORED] pending disclosure).",
-        es: "**Beca de investigación en INSAIT**: 15 plazas para más de 2.800 candidaturas. **Encontré una vulnerabilidad en i2pd** mediante fuzzing (CVE ID [CENSORED] pendiente de divulgación).",
+        es: "**Becario de investigación en INSAIT** (15 plazas entre más de 2.800 candidaturas). **Encontré una vulnerabilidad en i2pd** mediante fuzzing (CVE ID [CENSORED] pendiente de divulgación).",
       },
       {
         en: "**Code merged into FreeBSD**: C23 floating-point functions in libm, the system math library.",
@@ -202,7 +202,7 @@ export const portfolio: PortfolioData = {
       },
       {
         en: "**HTTP/1.1 server from scratch** in C++20, with an epoll event loop and a thread pool: **123k requests/s** in benchmarks.",
-        es: "**Servidor HTTP/1.1 desde cero** en C++20, con un bucle de eventos epoll y un pool de hilos: **123 000 peticiones/s** en pruebas de rendimiento.",
+        es: "**Servidor HTTP/1.1 desde cero** en C++20, con un bucle de eventos epoll y un pool de hilos: **123.000 peticiones/s** en pruebas de rendimiento.",
       },
       {
         en: "**GPA 9.06/10**, three Matrícula de Honor (top 5% grade) and the Comunidad de Madrid Excellence Scholarship (2024/25, 2025/26).",
@@ -211,7 +211,7 @@ export const portfolio: PortfolioData = {
     ],
     now: {
       en: "Now: Erasmus exchange at TUM (Munich) until August 2027. In the 2027 summer semester, a Guided Research in Prof. Pramod Bhatotia's chair on systems for fast and secure ML inference.",
-      es: "Ahora: Erasmus en la TUM (Múnich) hasta agosto de 2027. En el semestre de verano de 2027, una Guided Research en la cátedra del Prof. Pramod Bhatotia sobre sistemas para inferencia de ML rápida y segura.",
+      es: "Ahora: de Erasmus en la TUM (Múnich) hasta agosto de 2027. En el semestre de verano de 2027 haré una Guided Research en la cátedra del Prof. Pramod Bhatotia sobre sistemas para inferencia de ML rápida y segura.",
     },
     facts: [
       {
@@ -268,11 +268,11 @@ export const portfolio: PortfolioData = {
       location: { en: "Sofia, Bulgaria", es: "Sofía, Bulgaria" },
       jobs: [
         {
-          role: { en: "Summer Research Fellow · SURF 2026", es: "Beca de investigación de verano · SURF 2026" },
+          role: { en: "Summer Research Fellow · SURF 2026", es: "Becario de investigación de verano · SURF 2026" },
           date: { en: "June – August 2026", es: "Junio – agosto 2026" },
           summary: {
             en: "One of 15 students selected from 2,800+ applicants to research the security of the I2P anonymity network.",
-            es: "Selección entre más de 2.800 candidaturas (15 plazas) para investigar la seguridad de la red de anonimato I2P.",
+            es: "Uno de los 15 estudiantes seleccionados entre más de 2.800 candidaturas para investigar la seguridad de la red de anonimato I2P.",
           },
           details: [
             {
@@ -281,7 +281,7 @@ export const portfolio: PortfolioData = {
             },
             {
               en: "Built an ephemeral Docker testnet of i2pd and Java I2P routers (`i2p_testnet`) to run attack experiments in isolation.",
-              es: "Construcción de una testnet efímera en Docker con routers i2pd y Java I2P (`i2p_testnet`) para ejecutar los experimentos de ataque de forma aislada.",
+              es: "Creación de una testnet efímera en Docker con routers i2pd y Java I2P (`i2p_testnet`) para ejecutar experimentos de ataque de forma aislada.",
             },
             {
               en: "Found a vulnerability in i2pd (CVE ID [CENSORED]); technical details [CENSORED] pending coordinated disclosure.",
@@ -346,7 +346,7 @@ export const portfolio: PortfolioData = {
       year: 2026,
       summary: {
         en: "Selected by GPA for a 10-day program at NPU in Xi'an, with a course on the foundations and applications of large language models.",
-        es: "Selección por expediente para un programa de 10 días en la NPU (Xi'an), con un curso sobre fundamentos y aplicaciones de los grandes modelos de lenguaje.",
+        es: "Seleccionado por expediente para un programa de 10 días en la NPU (Xi'an), con un curso sobre fundamentos y aplicaciones de los grandes modelos de lenguaje.",
       },
     },
     {
@@ -367,7 +367,7 @@ export const portfolio: PortfolioData = {
       year: 2025,
       content: {
         en: "Merit scholarship for university students whose grade average clears a cut-off; awarded in 2024/25 and 2025/26.",
-        es: "Beca por mérito para universitarios cuya nota media supera una nota de corte; concedida en 2024/25 y 2025/26.",
+        es: "Beca de mérito para estudiantes universitarios cuya nota media supera el corte exigido; concedida en los cursos 2024/25 y 2025/26.",
       },
     },
     {
@@ -388,11 +388,11 @@ export const portfolio: PortfolioData = {
       title: { en: "POSTHaste HTTP server", es: "Servidor HTTP POSTHaste" },
       blurb: {
         en: "A zero-dependency HTTP/1.1 server written from scratch in C++20, benchmarked at 123k requests/s.",
-        es: "Un servidor HTTP/1.1 sin dependencias, escrito desde cero en C++20, con 123 000 peticiones/s en pruebas de rendimiento.",
+        es: "Un servidor HTTP/1.1 sin dependencias, escrito desde cero en C++20, con 123.000 peticiones/s en pruebas de rendimiento.",
       },
       longDescription: {
         en: "Reactor pattern on an edge-triggered epoll loop, a bounded lock-free MPMC queue, and a worker thread pool, serving a Pastebin-style app. The write-up covers the architecture and a response-framing bug that only appeared behind Nginx.",
-        es: "Patrón Reactor sobre un bucle epoll edge-triggered, una cola MPMC lock-free acotada y un pool de hilos, sirviendo una aplicación tipo Pastebin. El artículo explica la arquitectura y un fallo de enmarcado de respuestas que solo aparecía detrás de Nginx.",
+        es: "Patrón Reactor sobre un bucle epoll edge-triggered, una cola MPMC lock-free acotada y un pool de hilos, sirviendo una aplicación tipo Pastebin. El artículo explica la arquitectura y un fallo en el framing HTTP que solo aparecía detrás de Nginx.",
       },
       image: "/img/projects/posthaste.png",
       badges: ["C++20", "epoll", "Lock-Free", { en: "Networking", es: "Redes" }],
@@ -432,7 +432,7 @@ export const portfolio: PortfolioData = {
       },
       longDescription: {
         en: "Technical details [CENSORED] pending coordinated disclosure; the paper is under submission (venue [CENSORED] pending review).",
-        es: "Detalles técnicos [CENSORED] pendientes de divulgación coordinada; el artículo está enviado (venue [CENSORED] pending review).",
+        es: "Detalles técnicos [CENSORED] pendientes de divulgación coordinada; artículo enviado (congreso [CENSORED] pendiente de revisión).",
       },
       status: { en: "pending disclosure", es: "pendiente de divulgación" },
       badges: ["I2P", "C++", "Fuzzing", { en: "Security Research", es: "Seguridad" }],
@@ -448,7 +448,7 @@ export const portfolio: PortfolioData = {
       },
       longDescription: {
         en: "Built at the TUM Blockchain & AI Hackathon 2026 with Sokosumi, Masumi and Blockfrost. Payments sit in Masumi escrow on Cardano, the local model does the work, and a result hash is committed on-chain for disputes.",
-        es: "Construido en el TUM Blockchain & AI Hackathon 2026 con Sokosumi, Masumi y Blockfrost. Los pagos quedan en depósito (escrow) de Masumi sobre Cardano, el modelo local hace el trabajo y un hash del resultado se registra en la cadena para las disputas.",
+        es: "Desarrollado en el TUM Blockchain & AI Hackathon 2026 con Sokosumi, Masumi y Blockfrost. Los pagos quedan en depósito (escrow) de Masumi en Cardano, el modelo local realiza el trabajo y el hash del resultado se registra en la cadena para resolver posibles disputas.",
       },
       status: { en: "hackathon project", es: "proyecto de hackathon" },
       badges: ["Node.js", "LLM", "Cardano", { en: "Blockchain", es: "Blockchain" }],
@@ -460,7 +460,7 @@ export const portfolio: PortfolioData = {
       title: { en: "malloc from scratch", es: "malloc desde cero" },
       blurb: {
         en: "A drop-in malloc/free/realloc in C, written to learn how the heap works.",
-        es: "Un malloc/free/realloc intercambiable en C, escrito para entender cómo funciona el heap.",
+        es: "Implementación sustituta (drop-in) de malloc/free/realloc en C, escrita para entender cómo funciona el heap.",
       },
       longDescription: {
         en: "Covers heap layout, free-list management, and fragmentation.",
@@ -479,7 +479,7 @@ export const portfolio: PortfolioData = {
       },
       longDescription: {
         en: "Sorting runs on POSIX threads so the UI stays responsive while it renders.",
-        es: "La ordenación corre en hilos POSIX para que la interfaz siga respondiendo mientras se dibuja.",
+        es: "La ordenación se ejecuta en hilos POSIX para que la interfaz siga respondiendo mientras se dibuja.",
       },
       badges: ["C", "SDL3", { en: "Concurrency", es: "Concurrencia" }],
       links: [{ label: { en: "Source", es: "Código" }, url: "https://github.com/jesuscbm/sorting_visualizer" }],
@@ -501,7 +501,7 @@ export const portfolio: PortfolioData = {
     },
     {
       id: "dos-workshop",
-      title: { en: "DoS workshop lab", es: "Laboratorio de un taller de DoS" },
+      title: { en: "DoS workshop lab", es: "Laboratorio de taller de DoS" },
       blurb: {
         en: "A containerized lab for practicing and analyzing Layer 7 denial-of-service attacks.",
         es: "Un laboratorio en contenedores para practicar y analizar ataques de denegación de servicio de capa 7.",
